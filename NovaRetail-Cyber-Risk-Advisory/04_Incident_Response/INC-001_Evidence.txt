@@ -1,0 +1,28 @@
+INC-001 | simulation | 2026-12-01 UTC
+Selected transcript excerpts (account identity and local path omitted).
+
+RT11_exercise_start.txt
+Tue Dec  1 05:01:12 PM UTC 2026
+
+RT11_detection_time.txt
+Tue Dec  1 05:21:12 PM UTC 2026
+
+RT11_session_revocation.txt
+Sessions before: 2
+Sessions after: 0
+
+RT11_containment_time.txt
+Tue Dec  1 05:27:30 PM UTC 2026
+
+RT11_order_check.txt
+Order count: 5
+
+RT11_recovery_web_test.txt
+HTTP/1.1 200 OK
+Date: Tue, 01 Dec 2026 17:44:48 GMT
+Server: Apache
+
+RT11_recovery_time.txt
+Tue Dec  1 05:44:49 PM UTC 2026
+
+Notes: three failed login events followed by successful login are documented in the Activity Log screenshot. Password/session recovery and MFA regression are recorded in the exercise notes. Automatic alerting and full service restoration were not tested.

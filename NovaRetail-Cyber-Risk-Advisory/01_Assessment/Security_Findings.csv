@@ -1,0 +1,25 @@
+﻿Finding ID,SA group,Asset IDs,Finding,Evidence state,Evidence IDs,CSF categories,Baseline status
+FND-001,SA-02,AST-001; AST-012,Host firewall default-deny gap,Confirmed gap,EV-06,PR.IR; PR.PS,Open
+FND-002,SA-03 / SA-08,AST-001,OS patch triage,Tool finding,EV-07; EV-08,ID.RA; PR.PS,Open
+FND-003,SA-04,AST-003; AST-005; AST-017; AST-018,Container image scanner findings,Tool finding,EV-09; EV-10; EV-11,ID.RA; PR.PS,Open
+FND-004,SA-04,AST-002; AST-003; AST-005,Missing declared resource limits,Confirmed gap,EV-12,PR.IR,Open
+FND-005,SA-05 / SA-11,AST-003; AST-004; AST-009,HTTP without TLS,Confirmed gap,EV-14; EV-15; EV-25,PR.DS,Open
+FND-006,SA-06,AST-009,Privileged MFA not enforced,Tester reported,EV-18,PR.AA,Open
+FND-007,SA-05,AST-003; AST-004,Unnecessary software review,Review required,EV-14; EV-15; EV-16,ID.AM; PR.PS,Open
+FND-008,SA-07,AST-005; AST-012,DB secure transport not required,Confirmed gap,EV-20,PR.DS,Open
+FND-009,SA-07,AST-005; AST-015,DB least privilege review,Review required,EV-19,PR.AA,Open
+FND-010,SA-09,AST-016; AST-001,Docker log rotation gap,Confirmed gap,EV-21,PR.PS; DE.CM,Open
+FND-011,SA-10,AST-005; AST-013; AST-014,Scheduled backup evidence gap,Evidence gap,EV-23,PR.DS,Open
+FND-012,SA-10,AST-005; AST-007; AST-013,Recovery test gap,Evidence gap,EV-23,RC.RP,Open
+FND-013,SA-11,AST-013; AST-014; AST-006,Storage encryption not verified,Evidence gap,EV-24,PR.DS,Open
+FND-014,SA-09,AST-016,Off-host logging not verified,Review required,EV-07,DE.CM; PR.DS,Open
+FND-015,SA-11,AST-017; AST-018,Version disclosure,Confirmed gap,EV-25,PR.PS,Open
+FND-016,SA-03,AST-001,File integrity monitoring review,Review required,EV-07,DE.CM,Open
+FND-017,SA-05,AST-003; AST-004,REST/loopback/scheduler errors,Review required,EV-15,PR.IR; PR.PS,Open
+FND-018,SA-01 / SA-03,AST-001; AST-012,CUPS/service review,Review required,EV-01; EV-02; EV-05; EV-07,PR.PS; PR.IR,Open
+FND-019,SA-03,AST-001,Kernel settings review,Review required,EV-07,PR.PS,Open
+FND-020,SA-03,AST-001,Malware protection review,Review required,EV-07,DE.CM,Open
+FND-021,SA-04,AST-002; AST-003; AST-005,Runtime security profile review,Review required,EV-12,PR.PS,Open
+FND-022,SA-05,AST-004; AST-014,Uploads protection not verified,Review required,EV-15,PR.DS; PR.AA,Open
+FND-023,SA-07,AST-005,Local infile enabled,Review required,EV-20,PR.PS,Open
+FND-024,SA-09,AST-016; AST-005; AST-009,Authentication audit trail gap,Evidence gap,EV-07; EV-20; EV-22,DE.CM; DE.AE,Open

@@ -1,0 +1,19 @@
+﻿Asset ID,Asset,Type,C,I,A,Criticality,Verification at baseline
+AST-001,Ubuntu Virtual Machine,Infrastructure,4,5,5,Critical,Confirmed
+AST-002,Docker Engine,Platform,4,5,5,Critical,Confirmed
+AST-003,WordPress,Application,3,5,5,Critical,Confirmed
+AST-004,WooCommerce,Application,4,5,5,Critical,Confirmed
+AST-005,MariaDB,Database,5,5,5,Critical,Confirmed
+AST-006,Customer Information,Data,5,4,3,Critical,Partial
+AST-007,Order Information,Data,4,5,4,Critical,Confirmed
+AST-008,Product Information,Data,2,4,3,High,Confirmed
+AST-009,Administrator Account,Identity,5,5,4,Critical,Confirmed
+AST-010,Shop Manager Account,Identity,4,4,3,High,Confirmed
+AST-011,Customer Accounts,Identity,4,4,3,High,Confirmed
+AST-012,Docker Network,Network,3,4,4,High,Partial
+AST-013,Database Volume,Storage,5,5,5,Critical,Confirmed
+AST-014,WordPress Volume,Storage,4,5,4,Critical,Confirmed
+AST-015,Database Credentials,Secret,5,5,4,Critical,Partial
+AST-016,Application Logs,Log Data,3,4,3,High,Partial
+AST-017,Apache HTTP Server,Software,3,5,5,Critical,Confirmed
+AST-018,PHP Runtime,Software,3,5,5,Critical,Confirmed

@@ -1,0 +1,60 @@
+﻿Evidence ID,Workstream,Date (UTC),Observation / record,Evidence basis and limitations
+EV-01,SA-01,Baseline,Web bound to 127.0.0.1:8080; DB port not published; baseline listener inventory.,Terminal/record excerpt; summarized baseline record.
+EV-02,SA-01,Baseline,"Loopback Nmap: three open TCP ports (631, 8080, 44765).",Terminal/record excerpt; summarized baseline record.
+EV-03,SA-01,Baseline,Host-only retest: all five selected TCP ports closed. Initial empty scan excluded.,Terminal/record excerpt; summarized baseline record.
+EV-04,SA-01,Baseline,Windows TCP 3306 failed with ping success; 8080 connect failed. Limited to tested source.,Terminal/record excerpt; summarized baseline record.
+EV-05,SA-01,Baseline,VM interfaces and routes: NAT and host-only adapters; service process review.,Terminal/record excerpt; summarized baseline record.
+EV-06,SA-02,Baseline,"UFW inactive; IPv4 INPUT ACCEPT, FORWARD DROP; Docker rules present.",Terminal/record excerpt; summarized baseline record.
+EV-07,SA-03,Baseline,"Lynis 3.1.6: 61/100, 254 tests, one warning and 38 suggestions.",Terminal/record excerpt; summarized baseline record.
+EV-08,SA-08,Baseline,Upgradable-package and security-update inventory; not a confirmed CVE list.,Terminal/record excerpt; summarized baseline record.
+EV-09,SA-04,Baseline,"WordPress Trivy scan: 1,869 vulnerability occurrences; raw JSON not published.",Scanner statistics; summarized baseline record.
+EV-10,SA-04,Baseline,MariaDB Trivy scan: 117 vulnerability occurrences; raw JSON not published.,Scanner statistics; summarized baseline record.
+EV-11,SA-04,Baseline,126 High/Critical occurrences; priority CSV excerpt includes two Critical entries.,Terminal/record excerpt; summarized baseline record.
+EV-12,SA-04,Baseline,"Privileged=false; no explicit User or SecurityOpt; Memory=0, NanoCPUs=0.",Terminal/record excerpt; summarized baseline record.
+EV-13,SA-04 / SA-07,Baseline,"Apache master root, workers www-data; MariaDB UID 999 matched mysql.",Terminal/record excerpt; summarized baseline record.
+EV-14,SA-05,Baseline,"WordPress/WooCommerce inventory: 5 active and 3 inactive plugins, 2 inactive themes; HTTPS false.",Screenshot and text; summarized baseline record.
+EV-15,SA-05,Baseline,"Site Health: 3 critical issues, 7 recommendations, 30 passed tests. Critical issues are not CVSS ratings.",Screenshot; summarized baseline record.
+EV-16,SA-05 / SA-08,Baseline,"Update screen reported core, plugins and themes up to date on 29 Nov 2026.",Screenshot; summarized baseline record.
+EV-17,SA-06,Baseline,"Five users, three roles; complete role-test matrix not verified.",Tester-reported; summarized baseline record.
+EV-18,SA-06,Baseline,Administrator password-only login reported at baseline.,Tester-reported; summarized baseline record.
+EV-19,SA-07,Baseline,"Application account: USAGE globally; 20 schema privileges, no grant option.",Terminal/record excerpt; summarized baseline record.
+EV-20,SA-07,Baseline,SSL supported; require_secure_transport OFF; local_infile ON; general/slow log OFF.,Terminal/record excerpt; summarized baseline record.
+EV-21,SA-09,Baseline,Docker json-file driver; max-size and max-file not configured on either container.,Terminal/record excerpt; summarized baseline record.
+EV-22,SA-09,Baseline,HTTP GET/POST and response codes recorded; full authentication audit trail not established.,Terminal/record excerpt; summarized baseline record.
+EV-23,SA-10,Baseline,No backup found in searched paths; no user/root crontab or identified NovaRetail backup timer.,Terminal/record excerpt; summarized baseline record.
+EV-24,SA-11,Baseline,VM root ext4; no LUKS mapping observed. Host/VirtualBox encryption not verified.,Terminal/record excerpt; summarized baseline record.
+EV-25,SA-11,Baseline,HTTP 200; Apache and PHP versions disclosed in response headers.,Terminal/record excerpt; summarized baseline record.
+EV-26,SA-11,Baseline,Environment file mode 600.,Terminal/record excerpt; summarized baseline record.
+EV-27,SA-12,Baseline,18 assets and data classification; CIA ratings and ownership are estimates.,Project workbook; summarized baseline record.
+EV-28,SA-12,Baseline,"Fictional SME: 30 employees, two IT staff; authorized lab scope.",Simulated business scope; not an approved company policy.
+EV-29,SA-05 / SA-06,Baseline,"Five products, five business orders and five users at baseline; synthetic records.",Screenshot; summarized baseline record.
+EV-30,SA-12,Baseline,Governance questionnaire; simulated organizational assumptions.,Simulated documentation; summarized baseline record.
+EV-31,Phase 05,Baseline,"Project risk method: 5×5 matrix, local thresholds and 12-month horizon.",Project documentation; summarized baseline record.
+EV-32,Phase 05,Baseline,23 risk IDs; baseline and target are estimates.,Project documentation; summarized baseline record.
+EV-33,Phase 05,Baseline,5×5 risk matrix snapshot.,Project documentation; summarized baseline record.
+EV-34,Phase 03,Baseline,Baseline architecture and data flows; topology review after changes required.,Project documentation; summarized baseline record.
+EV-35,RT-01,2026-11-29,"Backup integrity: four checksum checks OK; database restore matched table list, five users and five products.",Source log excerpt and RT-01 assessment; full-site recovery not tested.
+EV-36,RT-01,2026-11-29,"Result=success; ExecMainStatus=0; 9.770s wall clock; daily timer 02:00 UTC. Source/restore: 5 business orders + 3 auto-drafts, no diff.","Terminal output; actual scheduled execution, off-VM copy and retention unverified."
+EV-37,RT-02,2026-11-29,2FA challenge shown; invalid verification code rejected; admin dashboard and customer account reached.,Four screenshots; full role enforcement and recovery codes not verified.
+EV-38,RT-03/04,Open,CPU/RAM limits and Docker log rotation not verified after treatment.,Final runtime configuration evidence pending.
+EV-39,RT-04,2026-11-30,"Events 1002 failed login, 1000 login, 9077 product rename, 9072 product opened; retention setting 3 months.",Screenshots; actual purge/ACL/remote alerts unverified.
+EV-40,RT-05,2026-11-30,"APT 124 -> 0 immediately before/after patch; Lynis 61 -> 66; warnings 1 -> 0; 254 tests, 38 suggestions.",Terminal log; baseline initial package count 148; Lynis change not solely attributable to patching.
+EV-41,RT-05,2026-11-30,Pull under selected tags returned unchanged image IDs.,No demonstrated CVE remediation; TLS build only enabled SSL.
+EV-42,RT-06,2026-11-30,UFW active; default deny incoming/routed; allow outgoing; INPUT DROP; five selected TCP ports closed. Windows tests 8080/3306 failed.,Local scan plus Windows tests; ports were already isolated at baseline.
+EV-43,RT-07,2026-11-30,Syntax OK; Server: Apache; X-Powered-By absent; theme editor access denied.,Terminal and screenshot; plugin-editor and final plugin/theme inventory incomplete.
+EV-44,RT-08,2026-11-30,HTTP 302 to HTTPS; TLSv1.3 / TLS_AES_256_GCM_SHA384; SSL certificate verified via OpenSSL; HTTP 200.,curl with explicit lab CA; Firefox trust and 8443 from Windows pending.
+EV-45,RT-08/09,2026-11-30,WooCommerce showed five business orders; browser displayed Not Secure and scheduler notice.,Screenshot; cannot claim browser trust or Site Health resolved.
+EV-46,RT-09,2026-11-30,local_infile=0; require_secure_transport=1; Ssl_cipher: TLS_AES_256_GCM_SHA384; Ssl_version: TLSv1.3; HTTPS 200.,WordPress PHP CLI session and HTTPS test; negative plaintext/identity test pending.
+EV-47,RT-09,Open,Database plaintext negative test not recorded.,Transport enforcement retest pending.
+EV-48,RT-10,2026-12-01,Eight draft policies and 32 proposed policy requirements.,Project documents; approval and operating effectiveness not established.
+EV-49,RT-11/12,Open,Incident response and residual-risk approval follow-up.,Incident observations: EV-50–58. Residual risk approval remains open.
+EV-50,RT-11,2026-12-01,"Activity Log: 3 failed logins (1002), 1 successful login (1000), My account viewed (2101).","Screenshot; manual detection, simulated customer account."
+EV-51,RT-11,2026-12-01,17:01:12 UTC,RT11_exercise_start.txt
+EV-52,RT-11,2026-12-01,17:21:12 UTC,RT11_detection_time.txt
+EV-53,RT-11,2026-12-01,Sessions before: 2; Sessions after: 0.,RT11_session_revocation.txt; account name omitted.
+EV-54,RT-11,2026-12-01,17:27:30 UTC,RT11_containment_time.txt
+EV-55,RT-11,2026-12-01,Order count: 5,RT11_order_check.txt; count only.
+EV-56,RT-11,2026-12-01,HTTP/1.1 200 OK; Date: 01 Dec 2026 17:44:48 GMT; Server: Apache.,RT11_recovery_web_test.txt; no claim of TLS handshake from headers alone.
+EV-57,RT-11,2026-12-01,17:44:49 UTC,RT11_recovery_time.txt
+EV-58,RT-11,2026-12-01,Old session/password rejected; new password accepted; admin MFA succeeded; automatic alerting not proven.,"RT11_lessons_learned.txt; tester-reported outcomes, not independent screenshots."
+EV-59,RT-12,2026-12-02,Post-treatment risk and control review.,Document-based review only; live retest and risk-owner approval pending.
